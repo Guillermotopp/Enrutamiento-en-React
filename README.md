@@ -17,4 +17,10 @@
     Usamos los componentes de enrutamiento y el componente Link 
 
 ## Bloques comunes y estilado de una SPA en React
+    Single Page Aplication (Aplicación de una sola pagina web)
+    tenemos elementos estáticos y dinámicos
+    Usamos NavLink para hacer los enlaces dinámicos (crea la clase active)
+    Navegamos entre diferentes componentes
+
+## 
 
